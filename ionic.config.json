@@ -1,0 +1,7 @@
+{
+  "name": "myJsonApp_ulang",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
